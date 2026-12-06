@@ -1,0 +1,287 @@
+[
+ {
+  "inner_brier": 0.2209717590033626,
+  "cfg_index": 4,
+  "cfg": {
+   "learning_rate": 0.03738407306661363,
+   "max_iter": 100,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.5944646910789175
+  },
+  "pi_s": 0.47272571084958337,
+  "n_train": 23282,
+  "n_test": 5821,
+  "seconds": 23.3,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 7,
+  "fold": "fold0"
+ },
+ {
+  "inner_brier": 0.22085964158681243,
+  "cfg_index": 4,
+  "cfg": {
+   "learning_rate": 0.03738407306661363,
+   "max_iter": 100,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.5944646910789175
+  },
+  "pi_s": 0.47272571084958337,
+  "n_train": 23282,
+  "n_test": 5821,
+  "seconds": 24.5,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 7,
+  "fold": "fold1"
+ },
+ {
+  "inner_brier": 0.221135838437149,
+  "cfg_index": 4,
+  "cfg": {
+   "learning_rate": 0.03738407306661363,
+   "max_iter": 100,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.5944646910789175
+  },
+  "pi_s": 0.4727483571704677,
+  "n_train": 23283,
+  "n_test": 5820,
+  "seconds": 24.9,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 7,
+  "fold": "fold2"
+ },
+ {
+  "inner_brier": 0.22198850997925176,
+  "cfg_index": 4,
+  "cfg": {
+   "learning_rate": 0.03738407306661363,
+   "max_iter": 100,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.5944646910789175
+  },
+  "pi_s": 0.47272571084958337,
+  "n_train": 23282,
+  "n_test": 5821,
+  "seconds": 24.6,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 7,
+  "fold": "fold3"
+ },
+ {
+  "inner_brier": 0.22025929892605253,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.4727483571704677,
+  "n_train": 23283,
+  "n_test": 5820,
+  "seconds": 25.0,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 7,
+  "fold": "fold4"
+ },
+ {
+  "inner_brier": 0.217424515136789,
+  "cfg_index": 6,
+  "cfg": {
+   "learning_rate": 0.03393451587558568,
+   "max_iter": 100,
+   "max_leaf_nodes": 63,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.21862285697604655
+  },
+  "pi_s": 0.4527478400285027,
+  "n_train": 22454,
+  "n_test": 5615,
+  "seconds": 24.9,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 14,
+  "fold": "fold0"
+ },
+ {
+  "inner_brier": 0.2165286823858165,
+  "cfg_index": 4,
+  "cfg": {
+   "learning_rate": 0.03738407306661363,
+   "max_iter": 100,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.5944646910789175
+  },
+  "pi_s": 0.4527520484503028,
+  "n_train": 22456,
+  "n_test": 5613,
+  "seconds": 23.9,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 14,
+  "fold": "fold1"
+ },
+ {
+  "inner_brier": 0.21735587402641982,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.452727677577377,
+  "n_train": 22455,
+  "n_test": 5614,
+  "seconds": 25.7,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 14,
+  "fold": "fold2"
+ },
+ {
+  "inner_brier": 0.21705426459455962,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.452727677577377,
+  "n_train": 22455,
+  "n_test": 5614,
+  "seconds": 24.2,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 14,
+  "fold": "fold3"
+ },
+ {
+  "inner_brier": 0.21697825783107066,
+  "cfg_index": 4,
+  "cfg": {
+   "learning_rate": 0.03738407306661363,
+   "max_iter": 100,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.5944646910789175
+  },
+  "pi_s": 0.4527520484503028,
+  "n_train": 22456,
+  "n_test": 5613,
+  "seconds": 24.5,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 14,
+  "fold": "fold4"
+ },
+ {
+  "inner_brier": 0.203563466734168,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.44148356637007447,
+  "n_train": 22028,
+  "n_test": 5507,
+  "seconds": 25.2,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 28,
+  "fold": "fold0"
+ },
+ {
+  "inner_brier": 0.20408632054574125,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.44148356637007447,
+  "n_train": 22028,
+  "n_test": 5507,
+  "seconds": 24.7,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 28,
+  "fold": "fold1"
+ },
+ {
+  "inner_brier": 0.203490062755865,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.44145821037817223,
+  "n_train": 22027,
+  "n_test": 5508,
+  "seconds": 26.2,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 28,
+  "fold": "fold2"
+ },
+ {
+  "inner_brier": 0.2033537026984213,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.44148356637007447,
+  "n_train": 22028,
+  "n_test": 5507,
+  "seconds": 26.6,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 28,
+  "fold": "fold3"
+ },
+ {
+  "inner_brier": 0.2036008551755051,
+  "cfg_index": 7,
+  "cfg": {
+   "learning_rate": 0.03457343636102116,
+   "max_iter": 400,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 200,
+   "l2_regularization": 0.25894689277033356
+  },
+  "pi_s": 0.44146352535294386,
+  "n_train": 22029,
+  "n_test": 5506,
+  "seconds": 28.1,
+  "model": "hgb",
+  "protocol": "random",
+  "day": 28,
+  "fold": "fold4"
+ }
+]

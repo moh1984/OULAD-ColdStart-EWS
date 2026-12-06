@@ -1,0 +1,22 @@
+00:18:30 hgb lomo 7 AAA inner_brier=0.2224 37.2s
+00:19:03 hgb lomo 7 BBB inner_brier=0.2221 32.7s
+00:19:35 hgb lomo 7 CCC inner_brier=0.2233 32.3s
+00:20:07 hgb lomo 7 DDD inner_brier=0.2268 32.2s
+00:20:39 hgb lomo 7 EEE inner_brier=0.2242 31.8s
+00:21:11 hgb lomo 7 FFF inner_brier=0.2273 31.8s
+00:21:46 hgb lomo 7 GGG inner_brier=0.2235 35.3s
+00:22:23 hgb lomo 14 AAA inner_brier=0.2207 35.9s
+00:22:53 hgb lomo 14 BBB inner_brier=0.2244 30.3s
+00:23:24 hgb lomo 14 CCC inner_brier=0.2252 30.6s
+00:23:54 hgb lomo 14 DDD inner_brier=0.2251 30.6s
+00:24:26 hgb lomo 14 EEE inner_brier=0.2261 32.1s
+00:24:56 hgb lomo 14 FFF inner_brier=0.2291 29.5s
+00:25:31 hgb lomo 14 GGG inner_brier=0.2273 34.5s
+00:26:06 hgb lomo 28 AAA inner_brier=0.2097 35.1s
+00:26:37 hgb lomo 28 BBB inner_brier=0.2112 31.2s
+00:27:11 hgb lomo 28 CCC inner_brier=0.2140 33.9s
+00:27:43 hgb lomo 28 DDD inner_brier=0.2141 31.5s
+00:28:16 hgb lomo 28 EEE inner_brier=0.2136 33.5s
+00:28:46 hgb lomo 28 FFF inner_brier=0.2133 29.7s
+00:29:19 hgb lomo 28 GGG inner_brier=0.2120 32.5s
+00:29:20 DONE main ['hgb'] 11.5 min

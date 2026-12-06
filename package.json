@@ -1,0 +1,6 @@
+{
+  "name": "oulad-coldstart-ews-manuscript-tools",
+  "private": true,
+  "description": "Regenerates the manuscript tables/numbers from paper/paper_numbers.json",
+  "dependencies": { "docx": "9.8.1" }
+}

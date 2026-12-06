@@ -1,0 +1,22 @@
+00:41:15 rf lomo 7 AAA inner_brier=0.2232 103.5s
+00:42:33 rf lomo 7 BBB inner_brier=0.2211 77.5s
+00:43:56 rf lomo 7 CCC inner_brier=0.2241 82.7s
+00:45:18 rf lomo 7 DDD inner_brier=0.2243 82.3s
+00:46:53 rf lomo 7 EEE inner_brier=0.2265 94.5s
+00:48:02 rf lomo 7 FFF inner_brier=0.2267 68.9s
+00:49:35 rf lomo 7 GGG inner_brier=0.2236 93.0s
+00:51:18 rf lomo 14 AAA inner_brier=0.2212 102.7s
+00:52:35 rf lomo 14 BBB inner_brier=0.2204 76.8s
+00:54:00 rf lomo 14 CCC inner_brier=0.2231 85.2s
+00:55:20 rf lomo 14 DDD inner_brier=0.2209 80.6s
+00:56:54 rf lomo 14 EEE inner_brier=0.2252 93.8s
+00:58:07 rf lomo 14 FFF inner_brier=0.2257 72.9s
+00:59:44 rf lomo 14 GGG inner_brier=0.2241 96.3s
+01:01:35 rf lomo 28 AAA inner_brier=0.2098 111.0s
+01:02:56 rf lomo 28 BBB inner_brier=0.2086 81.4s
+01:04:28 rf lomo 28 CCC inner_brier=0.2124 91.6s
+01:05:56 rf lomo 28 DDD inner_brier=0.2110 88.0s
+01:07:32 rf lomo 28 EEE inner_brier=0.2122 96.2s
+01:08:52 rf lomo 28 FFF inner_brier=0.2117 79.5s
+01:10:28 rf lomo 28 GGG inner_brier=0.2106 96.5s
+01:10:32 DONE main ['rf'] 31.0 min

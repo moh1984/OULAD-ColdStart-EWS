@@ -1,0 +1,68 @@
+[
+ {
+  "inner_brier": 0.23173590246515907,
+  "cfg_index": 6,
+  "cfg": {
+   "min_samples_leaf": 5,
+   "max_features": 0.3,
+   "max_depth": 10
+  },
+  "em_pi_t": 0.23757138540630818,
+  "ess": 4526.786756500858,
+  "domain_auc": 0.740230292813826,
+  "domain_auc_insample": 0.741493699963979,
+  "pi_s": 0.45801669950276763,
+  "n_train": 10659,
+  "n_test": 16915,
+  "seconds": 26.1,
+  "model": "rf",
+  "protocol": "temporal",
+  "day": 7,
+  "fold": "2013to2014",
+  "domain_auc_ungrouped_v1_3": 0.7402054532414948
+ },
+ {
+  "inner_brier": 0.22635986170713437,
+  "cfg_index": 2,
+  "cfg": {
+   "min_samples_leaf": 1,
+   "max_features": "sqrt",
+   "max_depth": 10
+  },
+  "em_pi_t": 0.12483498267380758,
+  "ess": 3473.4936318835566,
+  "domain_auc": 0.7933918355288433,
+  "domain_auc_insample": 0.7941543692867793,
+  "pi_s": 0.4544172932330827,
+  "n_train": 10640,
+  "n_test": 15989,
+  "seconds": 26.4,
+  "model": "rf",
+  "protocol": "temporal",
+  "day": 14,
+  "fold": "2013to2014",
+  "domain_auc_ungrouped_v1_3": 0.7930251301764323
+ },
+ {
+  "inner_brier": 0.21989832752790547,
+  "cfg_index": 9,
+  "cfg": {
+   "min_samples_leaf": 50,
+   "max_features": 0.3,
+   "max_depth": 10
+  },
+  "em_pi_t": 0.25228680529383674,
+  "ess": 4271.919330734727,
+  "domain_auc": 0.7605848579848917,
+  "domain_auc_insample": 0.7617360682809642,
+  "pi_s": 0.4399040767386091,
+  "n_train": 10425,
+  "n_test": 15724,
+  "seconds": 30.3,
+  "model": "rf",
+  "protocol": "temporal",
+  "day": 28,
+  "fold": "2013to2014",
+  "domain_auc_ungrouped_v1_3": 0.7602971187029008
+ }
+]

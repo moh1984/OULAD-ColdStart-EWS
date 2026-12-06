@@ -1,0 +1,107 @@
+{
+ "rq3_spearman_shift_vs_em_gain": {
+  "rho": -0.43995986072430526,
+  "p": 0.0003085387847050794,
+  "n": 63
+ },
+ "rq3_spearman_domainauc_vs_iw_gain": {
+  "rho": 0.34885414906710965,
+  "p": 0.005076950107181633,
+  "n": 63
+ },
+ "prior_estimation": {
+  "mae_source_prior": 0.08321064082709383,
+  "mae_mean_A1": 0.09965693375226406,
+  "mae_em": 0.39489467148528146
+ },
+ "prior_estimation_mae_by_model": {
+  "src": {
+   "hgb": 0.0832,
+   "lr": 0.0832,
+   "rf": 0.0832
+  },
+  "meanp": {
+   "hgb": 0.1051,
+   "lr": 0.0904,
+   "rf": 0.1034
+  },
+  "em": {
+   "hgb": 0.424,
+   "lr": 0.3392,
+   "rf": 0.4215
+  },
+  "bbse": {
+   "hgb": 0.4497,
+   "lr": 0.3888,
+   "rf": 0.4475
+  }
+ },
+ "domain_auc_by_day": {
+  "min": {
+   "7": 0.861,
+   "14": 0.917,
+   "28": 0.942
+  },
+  "median": {
+   "7": 0.911,
+   "14": 0.946,
+   "28": 0.989
+  },
+  "max": {
+   "7": 0.978,
+   "14": 0.985,
+   "28": 1.0
+  }
+ },
+ "domain_auc_insample_by_day": {
+  "min": {
+   "7": 0.862,
+   "14": 0.918,
+   "28": 0.942
+  },
+  "median": {
+   "7": 0.912,
+   "14": 0.947,
+   "28": 0.99
+  },
+  "max": {
+   "7": 0.978,
+   "14": 0.986,
+   "28": 1.0
+  }
+ },
+ "ess_frac_by_day": {
+  "min": {
+   "7": 0.041,
+   "14": 0.043,
+   "28": 0.021
+  },
+  "median": {
+   "7": 0.193,
+   "14": 0.137,
+   "28": 0.05
+  },
+  "max": {
+   "7": 0.249,
+   "14": 0.173,
+   "28": 0.123
+  }
+ },
+ "jackknife_sign_stable_share": {
+  "explore|A1_refit_check - A1_platt": 1.0,
+  "explore|A2b_bbse - A1_platt": 1.0,
+  "explore|A4_rank_A0_raw - A1_platt": 0.667,
+  "explore|A4_rank_A1_platt - A1_platt": 0.667,
+  "explore|A4_rank_A2_em - A1_platt": 0.778,
+  "explore|A4_rank_A3_iw - A1_platt": 0.222,
+  "explore|O1_oracle_prior - A1_platt": 1.0,
+  "explore|O2_oracle_recal - A1_platt": 1.0,
+  "rq1|A1 LOMO - random": 1.0,
+  "rq2|A0_raw - A1_platt": 0.111,
+  "rq2|A1_platt - B_prev": 1.0,
+  "rq2|A1_platt - B_rule": 1.0,
+  "rq2|A2_em - A0_raw": 1.0,
+  "rq2|A2_em - A1_platt": 1.0,
+  "rq2|A3_iw - A1_platt": 1.0
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "rows": {
+  "courses": 22,
+  "assessments": 206,
+  "studentInfo": 32593,
+  "studentRegistration": 32593,
+  "studentAssessment": 173912,
+  "vle": 6364,
+  "studentVle": 10655280
+ },
+ "descriptor_check": {
+  "students_in_courses_expected_32593": 32593,
+  "presentations_expected_22": 22,
+  "vle_pages_expected_6364": 6364,
+  "vle_log_entries_expected_10655280": 10655280,
+  "assessments_expected_206": 206,
+  "assessment_entries_expected_173912": 173912
+ },
+ "key_unique_studentInfo": true,
+ "key_unique_studentRegistration": true,
+ "info_vs_registration_merge": {
+  "both": 32593,
+  "left_only": 0,
+  "right_only": 0
+ },
+ "studentVle_enrolments_not_in_info": 0,
+ "studentAssessment_unknown_assessment_ids": 0,
+ "studentAssessment_enrolments_not_in_info": 0,
+ "students": {
+  "unique_students": 28785,
+  "enrolments": 32593,
+  "students_with_>1_enrolment": 3538,
+  "max_enrolments_per_student": 5,
+  "students_in_>1_module": 2479,
+  "student_module_pairs_with_>1_presentation": 1271,
+  "num_of_prev_attempts_dist": {
+   "0": 28421,
+   "1": 3299,
+   "2": 675,
+   "3": 142,
+   "4": 39,
+   "5": 13,
+   "6": 4
+  },
+  "student_presentation_pairs_with_>1_module_concurrently": 1078
+ },
+ "lomo_student_disjoint": {
+  "AAA": {
+   "held_out_enrolments": 748,
+   "train_enrolments_before": 31845,
+   "train_enrolments_removed_for_disjointness": 2
+  },
+  "BBB": {
+   "held_out_enrolments": 7909,
+   "train_enrolments_before": 24684,
+   "train_enrolments_removed_for_disjointness": 94
+  },
+  "CCC": {
+   "held_out_enrolments": 4434,
+   "train_enrolments_before": 28159,
+   "train_enrolments_removed_for_disjointness": 2391
+  },
+  "DDD": {
+   "held_out_enrolments": 6272,
+   "train_enrolments_before": 26321,
+   "train_enrolments_removed_for_disjointness": 857
+  },
+  "EEE": {
+   "held_out_enrolments": 2934,
+   "train_enrolments_before": 29659,
+   "train_enrolments_removed_for_disjointness": 1191
+  },
+  "FFF": {
+   "held_out_enrolments": 7762,
+   "train_enrolments_before": 24831,
+   "train_enrolments_removed_for_disjointness": 666
+  },
+  "GGG": {
+   "held_out_enrolments": 2534,
+   "train_enrolments_before": 30059,
+   "train_enrolments_removed_for_disjointness": 60
+  }
+ },
+ "final_result_overall": {
+  "Pass": 12361,
+  "Withdrawn": 10156,
+  "Fail": 7052,
+  "Distinction": 3024
+ },
+ "per_presentation": [
+  {
+   "code_module": "AAA",
+   "code_presentation": "2013J",
+   "n": 383,
+   "nonsuccess_rate": 0.2742,
+   "withdrawn": 0.1567,
+   "fail": 0.1175,
+   "module_presentation_length": 268
+  },
+  {
+   "code_module": "AAA",
+   "code_presentation": "2014J",
+   "n": 365,
+   "nonsuccess_rate": 0.3068,
+   "withdrawn": 0.1808,
+   "fail": 0.126,
+   "module_presentation_length": 269
+  },
+  {
+   "code_module": "BBB",
+   "code_presentation": "2013B",
+   "n": 1767,
+   "nonsuccess_rate": 0.5456,
+   "withdrawn": 0.2858,
+   "fail": 0.2598,
+   "module_presentation_length": 240
+  },
+  {
+   "code_module": "BBB",
+   "code_presentation": "2013J",
+   "n": 2237,
+   "nonsuccess_rate": 0.5208,
+   "withdrawn": 0.2879,
+   "fail": 0.2329,
+   "module_presentation_length": 268
+  },
+  {
+   "code_module": "BBB",
+   "code_presentation": "2014B",
+   "n": 1613,
+   "nonsuccess_rate": 0.5493,
+   "withdrawn": 0.3038,
+   "fail": 0.2455,
+   "module_presentation_length": 234
+  },
+  {
+   "code_module": "BBB",
+   "code_presentation": "2014J",
+   "n": 2292,
+   "nonsuccess_rate": 0.4974,
+   "withdrawn": 0.3268,
+   "fail": 0.1706,
+   "module_presentation_length": 262
+  },
+  {
+   "code_module": "CCC",
+   "code_presentation": "2014B",
+   "n": 1936,
+   "nonsuccess_rate": 0.6575,
+   "withdrawn": 0.4638,
+   "fail": 0.1937,
+   "module_presentation_length": 241
+  },
+  {
+   "code_module": "CCC",
+   "code_presentation": "2014J",
+   "n": 2498,
+   "nonsuccess_rate": 0.5937,
+   "withdrawn": 0.4311,
+   "fail": 0.1625,
+   "module_presentation_length": 269
+  },
+  {
+   "code_module": "DDD",
+   "code_presentation": "2013B",
+   "n": 1303,
+   "nonsuccess_rate": 0.6086,
+   "withdrawn": 0.3315,
+   "fail": 0.2771,
+   "module_presentation_length": 240
+  },
+  {
+   "code_module": "DDD",
+   "code_presentation": "2013J",
+   "n": 1938,
+   "nonsuccess_rate": 0.5722,
+   "withdrawn": 0.3514,
+   "fail": 0.2208,
+   "module_presentation_length": 261
+  },
+  {
+   "code_module": "DDD",
+   "code_presentation": "2014B",
+   "n": 1228,
+   "nonsuccess_rate": 0.6099,
+   "withdrawn": 0.399,
+   "fail": 0.2109,
+   "module_presentation_length": 241
+  },
+  {
+   "code_module": "DDD",
+   "code_presentation": "2014J",
+   "n": 1803,
+   "nonsuccess_rate": 0.5607,
+   "withdrawn": 0.3588,
+   "fail": 0.2019,
+   "module_presentation_length": 262
+  },
+  {
+   "code_module": "EEE",
+   "code_presentation": "2013J",
+   "n": 1052,
+   "nonsuccess_rate": 0.4211,
+   "withdrawn": 0.231,
+   "fail": 0.1901,
+   "module_presentation_length": 268
+  },
+  {
+   "code_module": "EEE",
+   "code_presentation": "2014B",
+   "n": 694,
+   "nonsuccess_rate": 0.4856,
+   "withdrawn": 0.2493,
+   "fail": 0.2363,
+   "module_presentation_length": 241
+  },
+  {
+   "code_module": "EEE",
+   "code_presentation": "2014J",
+   "n": 1188,
+   "nonsuccess_rate": 0.4242,
+   "withdrawn": 0.2576,
+   "fail": 0.1667,
+   "module_presentation_length": 269
+  },
+  {
+   "code_module": "FFF",
+   "code_presentation": "2013B",
+   "n": 1614,
+   "nonsuccess_rate": 0.5155,
+   "withdrawn": 0.2546,
+   "fail": 0.2608,
+   "module_presentation_length": 240
+  },
+  {
+   "code_module": "FFF",
+   "code_presentation": "2013J",
+   "n": 2283,
+   "nonsuccess_rate": 0.5204,
+   "withdrawn": 0.2957,
+   "fail": 0.2247,
+   "module_presentation_length": 268
+  },
+  {
+   "code_module": "FFF",
+   "code_presentation": "2014B",
+   "n": 1500,
+   "nonsuccess_rate": 0.564,
+   "withdrawn": 0.308,
+   "fail": 0.256,
+   "module_presentation_length": 241
+  },
+  {
+   "code_module": "FFF",
+   "code_presentation": "2014J",
+   "n": 2365,
+   "nonsuccess_rate": 0.5277,
+   "withdrawn": 0.3615,
+   "fail": 0.1662,
+   "module_presentation_length": 269
+  },
+  {
+   "code_module": "GGG",
+   "code_presentation": "2013J",
+   "n": 952,
+   "nonsuccess_rate": 0.3782,
+   "withdrawn": 0.0693,
+   "fail": 0.3088,
+   "module_presentation_length": 261
+  },
+  {
+   "code_module": "GGG",
+   "code_presentation": "2014B",
+   "n": 833,
+   "nonsuccess_rate": 0.4262,
+   "withdrawn": 0.12,
+   "fail": 0.3061,
+   "module_presentation_length": 241
+  },
+  {
+   "code_module": "GGG",
+   "code_presentation": "2014J",
+   "n": 749,
+   "nonsuccess_rate": 0.4072,
+   "withdrawn": 0.1682,
+   "fail": 0.239,
+   "module_presentation_length": 269
+  }
+ ],
+ "nonsuccess_rate_overall": 0.528,
+ "missing_values": {
+  "studentInfo": {
+   "imd_band": 1111
+  },
+  "studentRegistration": {
+   "date_registration": 45,
+   "date_unregistration": 22521
+  },
+  "assessments": {
+   "date": 11
+  },
+  "studentAssessment": {
+   "score": 173
+  },
+  "vle": {
+   "week_from": 5243,
+   "week_to": 5243
+  }
+ },
+ "missing_imd_by_region_top": {
+  "North Region": 731,
+  "Ireland": 266,
+  "South Region": 48,
+  "West Midlands Region": 39,
+  "Scotland": 12
+ },
+ "duplicates": {
+  "studentInfo": 0,
+  "studentRegistration": 0,
+  "studentAssessment": 0,
+  "vle": 0,
+  "assessments": 0,
+  "studentVle_exact": 787170,
+  "studentVle_same_student_site_date": 2195960,
+  "studentAssessment_same_student_assessment": 0
+ },
+ "unregistration_vs_label": {
+  "no_unreg_date": {
+   "Distinction": 3024,
+   "Fail": 7043,
+   "Pass": 12361,
+   "Withdrawn": 93
+  },
+  "has_unreg_date": {
+   "Distinction": 0,
+   "Fail": 9,
+   "Pass": 0,
+   "Withdrawn": 10063
+  }
+ },
+ "unregistration_date_quantiles": {
+  "0.0": -365.0,
+  "0.1": -38.0,
+  "0.25": -2.0,
+  "0.5": 27.0,
+  "0.75": 109.0,
+  "0.9": 170.0,
+  "1.0": 444.0
+ },
+ "unregistered_on_or_before_day0": 3097,
+ "registration_after_start": 234,
+ "registration_date_quantiles": {
+  "0.0": -322.0,
+  "0.5": -57.0,
+  "1.0": 167.0
+ },
+ "studentVle_date_range": [
+  -25,
+  269
+ ],
+ "studentVle_rows_before_day0": 688988,
+ "studentVle_rows_after_module_end": 0,
+ "enrolments_with_vle_activity_after_unregistration": 1279,
+ "assessment_types": {
+  "TMA": 106,
+  "CMA": 76,
+  "Exam": 24
+ },
+ "assessments_missing_due_date_by_type": {
+  "Exam": 11
+ },
+ "first_non_exam_due_day_per_presentation": {
+  "AAA-2013J": 19,
+  "AAA-2014J": 19,
+  "BBB-2013B": 19,
+  "BBB-2013J": 19,
+  "BBB-2014B": 12,
+  "BBB-2014J": 19,
+  "CCC-2014B": 18,
+  "CCC-2014J": 18,
+  "DDD-2013B": 23,
+  "DDD-2013J": 25,
+  "DDD-2014B": 25,
+  "DDD-2014J": 20,
+  "EEE-2013J": 33,
+  "EEE-2014B": 33,
+  "EEE-2014J": 33,
+  "FFF-2013B": 19,
+  "FFF-2013J": 19,
+  "FFF-2014B": 24,
+  "FFF-2014J": 24,
+  "GGG-2013J": 61,
+  "GGG-2014B": 61,
+  "GGG-2014J": 61
+ },
+ "presentations_with_assessment_due_by_day": {
+  "7": 0,
+  "14": 1,
+  "28": 16
+ },
+ "studentAssessment_is_banked": 1909,
+ "studentAssessment_submitted_before_day0": 2057,
+ "submissions_after_due_date_share": 0.2883,
+ "exam_score_rows": 4959,
+ "exam_presentations_with_scores": 6,
+ "enrolments_with_no_vle_records": 3365,
+ "no_vle_records_label": {
+  "Withdrawn": 2988,
+  "Fail": 374,
+  "Pass": 3
+ },
+ "risk_sets": {
+  "7": {
+   "excluded_unregistered_on_or_before_cutoff": 3415,
+   "risk_set": 29178,
+   "nonsuccess_prevalence": 0.4727,
+   "withdrawn_later_share": 0.2313,
+   "zero_clicks_by_cutoff": 2924,
+   "per_module_prevalence": {
+    "AAA": 0.2696,
+    "BBB": 0.4492,
+    "CCC": 0.5683,
+    "DDD": 0.5332,
+    "EEE": 0.3846,
+    "FFF": 0.48,
+    "GGG": 0.3848
+   },
+   "per_module_n": {
+    "AAA": 727,
+    "BBB": 6815,
+    "CCC": 3887,
+    "DDD": 5591,
+    "EEE": 2681,
+    "FFF": 7016,
+    "GGG": 2461
+   }
+  },
+  "14": {
+   "excluded_unregistered_on_or_before_cutoff": 4474,
+   "risk_set": 28119,
+   "nonsuccess_prevalence": 0.4529,
+   "withdrawn_later_share": 0.2024,
+   "zero_clicks_by_cutoff": 1691,
+   "per_module_prevalence": {
+    "AAA": 0.2645,
+    "BBB": 0.4283,
+    "CCC": 0.5434,
+    "DDD": 0.5176,
+    "EEE": 0.3595,
+    "FFF": 0.4571,
+    "GGG": 0.3818
+   },
+   "per_module_n": {
+    "AAA": 722,
+    "BBB": 6566,
+    "CCC": 3675,
+    "DDD": 5411,
+    "EEE": 2576,
+    "FFF": 6720,
+    "GGG": 2449
+   }
+  },
+  "28": {
+   "excluded_unregistered_on_or_before_cutoff": 5055,
+   "risk_set": 27538,
+   "nonsuccess_prevalence": 0.4413,
+   "withdrawn_later_share": 0.1855,
+   "zero_clicks_by_cutoff": 921,
+   "per_module_prevalence": {
+    "AAA": 0.2604,
+    "BBB": 0.4165,
+    "CCC": 0.5232,
+    "DDD": 0.5061,
+    "EEE": 0.3537,
+    "FFF": 0.4467,
+    "GGG": 0.3787
+   },
+   "per_module_n": {
+    "AAA": 718,
+    "BBB": 6434,
+    "CCC": 3519,
+    "DDD": 5284,
+    "EEE": 2553,
+    "FFF": 6593,
+    "GGG": 2437
+   }
+  }
+ },
+ "presentations_per_module": {
+  "AAA": [
+   "2013J",
+   "2014J"
+  ],
+  "BBB": [
+   "2013J",
+   "2014J",
+   "2013B",
+   "2014B"
+  ],
+  "CCC": [
+   "2014J",
+   "2014B"
+  ],
+  "DDD": [
+   "2013J",
+   "2014J",
+   "2013B",
+   "2014B"
+  ],
+  "EEE": [
+   "2013J",
+   "2014J",
+   "2014B"
+  ],
+  "FFF": [
+   "2013J",
+   "2014J",
+   "2013B",
+   "2014B"
+  ],
+  "GGG": [
+   "2013J",
+   "2014J",
+   "2014B"
+  ]
+ },
+ "vle_activity_types": 20,
+ "demographic_columns": [
+  "gender",
+  "region",
+  "highest_education",
+  "imd_band",
+  "age_band",
+  "disability"
+ ],
+ "category_levels": {
+  "gender": {
+   "M": 17875,
+   "F": 14718
+  },
+  "highest_education": {
+   "A Level or Equivalent": 14045,
+   "Lower Than A Level": 13158,
+   "HE Qualification": 4730,
+   "No Formal quals": 347,
+   "Post Graduate Qualification": 313
+  },
+  "age_band": {
+   "0-35": 22944,
+   "35-55": 9433,
+   "55<=": 216
+  },
+  "disability": {
+   "N": 29429,
+   "Y": 3164
+  }
+ }
+}
